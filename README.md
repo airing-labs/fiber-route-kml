@@ -2,7 +2,7 @@
 
 > FTTx optical fiber route KML/KMZ generator with 1310/1550 nm optical link budget calculation.
 
-[![CI](https://github.com/gas-gatrapurna/fiber-route-kml/actions/workflows/ci.yml/badge.svg)](https://github.com/gas-gatrapurna/fiber-route-kml/actions/workflows/ci.yml)
+[![CI](https://github.com/airing-labs/fiber-route-kml/actions/workflows/ci.yml/badge.svg)](https://github.com/airing-labs/fiber-route-kml/actions/workflows/ci.yml)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
@@ -19,7 +19,7 @@
 ## Installation
 
 ```bash
-git clone https://github.com/gas-gatrapurna/fiber-route-kml.git
+git clone https://github.com/airing-labs/fiber-route-kml.git
 cd fiber-route-kml
 python -m venv .venv
 source .venv/bin/activate  # Windows: .venv\Scripts\activate
@@ -59,9 +59,9 @@ pytest -v
 
 | Repository | Description |
 |---|---|
-| **[G-A-S-UNIVERSE/airing-go](https://github.com/G-A-S-UNIVERSE/airing-go)** | Go-native 4-layer ISP automation engine (Zabbix · LibreNMS · Akvorado · OLT) |
-| **[G-A-S-UNIVERSE/airing](https://github.com/G-A-S-UNIVERSE/airing)** | Python FastAPI OLT orchestration reference API |
-| **[gas-gatrapurna/fiberdoctor](https://github.com/gas-gatrapurna/fiberdoctor)** | Zero-dependency Go FTTH OLT diagnostics & optical triage toolkit |
+| **[airing-labs/airing-go](https://github.com/airing-labs/airing-go)** | Go-native 4-layer ISP automation engine (Zabbix · LibreNMS · Akvorado · OLT) |
+| **[airing-labs/airing](https://github.com/airing-labs/airing)** | Python FastAPI OLT orchestration reference API |
+| **[airing-labs/fiberdoctor](https://github.com/airing-labs/fiberdoctor)** | Zero-dependency Go FTTH OLT diagnostics & optical triage toolkit |
 
 ## License
 

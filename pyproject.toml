@@ -22,8 +22,8 @@ dev = [
 fiber-route-kml = "fiber_route_kml.cli:main"
 
 [project.urls]
-Repository = "https://github.com/gas-gatrapurna/fiber-route-kml"
-Issues = "https://github.com/gas-gatrapurna/fiber-route-kml/issues"
+Repository = "https://github.com/airing-labs/fiber-route-kml"
+Issues = "https://github.com/airing-labs/fiber-route-kml/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
